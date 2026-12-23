@@ -1,0 +1,5 @@
+﻿التقنية: Laravel 13 وPHP 8.4 وBlade وSQLite.
+التشغيل: composer install ثم php artisan migrate:fresh --seed ثم php artisan serve.
+الحسابات التجريبية موثقة في README.md، وكلمة المرور المحلية password.
+اختبار التواريخ: اضبط TEST_DATE قبل تشغيل الخادم؛ جرّب 2027-01-09 و10 و14 و15.
+النتيجة: 7 اختبارات ناجحة و52 تحققًا؛ الصور وملف PDF في مجلد output (screenshots/ وpdf/delegation-screenshots.pdf).
